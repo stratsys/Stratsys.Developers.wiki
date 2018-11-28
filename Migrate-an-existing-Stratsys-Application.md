@@ -17,7 +17,7 @@ Basic authentication is not supported in Platform.Developers. Instead, you creat
 > If your old application was a of type **Web application**, you have several choices:
 1. If the client was used in a _javascript app_, then your new client should have grant type **Implicit**.
    1. Go to Clients -> Add client, then create a new client with client type **Web application/Server to server** and Grant type **Implicit**.
-   2. For detailed instructions of how to setup a client please click [here](https://github.com/stratsys/Platform.Developers/wiki/How-to-set-up-integration-between-StratsysIdentityServer-and-third-party-application#create-client).
+   2. For detailed instructions of how to setup a client please click [here](https://github.com/stratsys/Stratsys.Developers/wiki/Integration-between-StratsysIdentityServer-and-third-party-application).
    3. In the implicit flow there is no need to make separate calls; a call to the _authorization_endpoint_ , described in the [Metadata document](https://github.com/stratsys/Stratsys.Developers/wiki/Metadata-document), will fetch both the ID Token and the Access Token.
    4. The client also need to be able to receive access tokens via the browser. To enable this, go to **Client -> Settings -> Properties ->** check **Allow access token via browser**.
 2. If your old client was a web application able to maintain a secret, then use the **Hybrid** grant type.
