@@ -1,4 +1,4 @@
-# How to set up integration between StratsysIdentityServer and third party application #
+## How to set up integration between StratsysIdentityServer and third party application ##
 
 ## Create client ##
 
