@@ -1,0 +1,1 @@
+This is described in detail by Microsoft [here](https://docs.microsoft.com/en-gb/azure/active-directory/develop/active-directory-protocols-openid-connect-code#send-the-sign-in-request).
