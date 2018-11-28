@@ -1,5 +1,3 @@
-## How to set up integration between StratsysIdentityServer and third party application ##
-
 ## Create client ##
 
 > Clients represent applications that can request tokens from your identityserver.
