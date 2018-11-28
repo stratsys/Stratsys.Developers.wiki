@@ -29,4 +29,5 @@ Basic authentication is not supported in Platform.Developers. Instead, you creat
 5. To be able to make calls against **Stratsys API v1**, you need to add the Stratsys API v1 API resource to your new client. 
    1. Go to **Client -> Settings -> Api resources -> Add resource -> Stratsys API v1**. 
    2. Pick the **Stratsys API v1 full access** scope and click **Save**.
-4. You should now be ready to go using your new client! 🥇 
+
+You should now be ready to go using your new client! 🥇 
