@@ -20,3 +20,8 @@ TODO!
 
 ### Second case: Access token request with a certificate
 A service-to-service access token request with a certificate contains the following parameters:
+
+| **Parameter**| **Description**| **Required**|
+|---|---|---|
+| grant_type | Specifies the requested response type. In a Client Credentials Grant flow, the value must be **client_credentials**. | yes |
+| client_id| The client id, found in **Platform Developers** under **Clients**, selecting the client you are using. | yes |
