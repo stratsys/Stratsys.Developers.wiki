@@ -1,10 +1,22 @@
 This is described in detail by Microsoft [here](https://docs.microsoft.com/en-gb/azure/active-directory/develop/active-directory-protocols-openid-connect-code#send-the-sign-in-request).
 
-# How the sign-in is made with different grant types
-
-## Service to service calls using client credentials 
+# Service to service calls using client credentials 
 > This is the simplest grant type and is used for server to server communication - tokens are always requested on behalf of a client, not a user.
 
 The  client credential flow works as follows:
 1. The client application authenticates to the Identity Server token issuance endpoint and requests an access token.
 2. The Identity Server token issuance endpoint issues the access token.
+
+## Request an Access Token
+To request an access token, use an HTTP POST to the tenant-specific Identity Server endpoint.
+```
+https://platformlogin[environment].stratsys.se/[tenantId]/connect/token
+```
+## Service-to-service access token request
+There are two cases depending on whether the client application chooses to be secured by a shared secret, or a certificate.
+
+### First case: Access token request with a shared secret
+TODO!
+
+### Second case: Access token request with a certificate
+A service-to-service access token request with a certificate contains the following parameters:
