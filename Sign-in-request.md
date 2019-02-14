@@ -46,7 +46,7 @@ grant_type=client_credentials
 | client_id| The client id, found in **Platform Developers** under **Clients**, selecting the client you are using.| yes |
 |client_assertion_type|The value must be `urn:ietf:params:oauth:client-assertion-type:jwt-bearer`|yes|
 |client_assertion|An assertion (a JSON Web Token) that you need to create and sign with the certificate you registered as credentials for your application. Read about [certificate credentials](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-certificate-credentials) to learn how to register your certificate and the format of the assertion.|yes|
-|scope|The **scope** allows the application to express the desired scope(s) of the access request. Got to **Platform Developers** -> **Clients** -> your **client** -> **Settings** -> **API resources** to view or edit the scopes available.|yes|
+|scope|The **scope** allows the application to express the desired scope(s) of the access request. Go to **Platform Developers** -> **Clients** -> your **client** -> **Settings** -> **API resources** to view or edit the scopes available.|yes|
 
 ### Example
 The following HTTP POST requests an access token for a web service requiring the `user.readwrite` scope with a certificate. (HTTP body realigned for readability.)
