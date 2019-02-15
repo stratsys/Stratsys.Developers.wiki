@@ -26,9 +26,6 @@ When using a shared secret, a service-to-service access token request contains t
 ### Example
 The following HTTP POST requests an access token for a web service requiring the user.readwrite scope with a certificate. (HTTP body realigned for readability.)
 
-### Second case: Access token request with a certificate
-A service-to-service access token request with a certificate contains the following parameters:
-
 ```
 POST /[tenantId]/connect/token HTTP/1.1
 Host: https://platformlogin[environment].stratsys.se
@@ -36,9 +33,12 @@ Content-Type: application/x-www-form-urlencoded
 
 grant_type=client_credentials
 &scope=user.readwrite
-&client_id=0818-4287-7414-34
-&client_secret=TODO!
+&client_id=0818-4287-7414-35
+&client_secret=K%2FMhc%2BlRGDdFWgKvl3SMnA%3D%3D
 ```
+
+### Second case: Access token request with a certificate
+A service-to-service access token request with a certificate contains the following parameters:
 
 | **Parameter**| **Description**| **Required**|
 |---|---|---|
@@ -58,7 +58,7 @@ Content-Type: application/x-www-form-urlencoded
 
 grant_type=client_credentials
 &scope=user.readwrite
-&client_id=0818-4287-7414-34
+&client_id=0818-4287-7414-35
 &client_assertion_type=urn%3Aietf%3Aparams%3Aoauth%3Aclient-assertion-type%3Ajwt-bearer
 &client_assertion=ey{a lot of characters here}O9WGWUyMdLiDipnmv5w
 ```
@@ -71,3 +71,6 @@ A success response contains a JSON OAuth 2.0 response with the following paramet
 |access_token|The requested access token. The calling web service can use this token to authenticate to the receiving web service.|
 |token_type|	Indicates the token type value. The only type that Identity Server supports is **Bearer**. For more information about bearer tokens, see [The OAuth 2.0 Authorization Framework: Bearer Token Usage (RFC 6750)](https://www.rfc-editor.org/rfc/rfc6750.txt).|
 |expires_in|How long the access token is valid (in seconds).|
+
+## See also
+- [Blog post](https://leastprivilege.com/2018/06/18/making-the-identitymodel-client-libraries-httpclientfactory-friendly/) describing how to use the IdentityModel nuget package for the client credentials flow. In C#.
