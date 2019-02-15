@@ -1,3 +1,6 @@
+Stratsys Identity Server supports several OpenId Connect flows:
+
+
 # Service to service calls using client credentials 
 > This is the simplest grant type and is used for server to server communication - tokens are always requested on behalf of a client, not a user.
 
