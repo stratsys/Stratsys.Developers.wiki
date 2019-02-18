@@ -28,7 +28,7 @@ The following HTTP POST requests an access token for a web service requiring the
 
 ```
 POST /[tenantId]/connect/token HTTP/1.1
-Host: https://platformlogin[environment].stratsys.se
+Host: https://login[environment].stratsys.se
 Content-Type: application/x-www-form-urlencoded
 
 grant_type=client_credentials
