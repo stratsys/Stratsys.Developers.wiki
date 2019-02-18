@@ -8,7 +8,7 @@ The  client credential flow works as follows:
 ## Request an Access Token
 To request an access token, use an HTTP POST to the tenant-specific Identity Server endpoint.
 ```
-https://platformlogin[environment].stratsys.se/[tenantId]/connect/token
+https://login[environment].stratsys.se/[tenantId]/connect/token
 ```
 ## Service-to-service access token request
 There are two cases depending on whether the client application chooses to be secured by a shared secret, or a certificate.
