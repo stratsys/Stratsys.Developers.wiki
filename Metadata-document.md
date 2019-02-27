@@ -4,5 +4,5 @@
 
 The OpenID Connect metadata document can be found at:
 ```
-https://logindev.stratsys.se/[tenantId]/.well-known/openid-configuration
+https://login.stratsys.se/[tenantId]/.well-known/openid-configuration
 ```
