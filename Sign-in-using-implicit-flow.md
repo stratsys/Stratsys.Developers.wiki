@@ -1,1 +1,1 @@
-todo
+> The OAuth2 implicit grant allows a client to obtain an access token (and id_token, when using OpenId Connect) directly from the authorization endpoint, without contacting the token endpoint nor authenticating the client. 
