@@ -74,3 +74,4 @@ A success response contains a JSON OAuth 2.0 response with the following paramet
 
 ## See also
 - [Blog post](https://leastprivilege.com/2018/06/18/making-the-identitymodel-client-libraries-httpclientfactory-friendly/) describing how to use the IdentityModel nuget package for the client credentials flow. In C#.
+- [Client credentials in Azure AD ](https://docs.microsoft.com/en-us/azure/active-directory/develop/v1-protocols-openid-connect-code#send-the-sign-in-request)
