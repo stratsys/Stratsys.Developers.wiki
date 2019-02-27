@@ -9,3 +9,6 @@ Welcome to the Stratsys.Developers wiki!
 * [How to migrate an existing Stratsys Application to Platform.Developers](https://github.com/stratsys/Stratsys.Developers/wiki/Migrate-an-existing-Stratsys-Application#how-to-migrate-an-existing-stratsys-application-to-platformdevelopers)
   * [How to use your new client](https://github.com/stratsys/Platform.Developers/wiki/Migrate-an-existing-Stratsys-Application#how-to-use-your-new-client)
 * [How to make a sign-in request](https://github.com/stratsys/Stratsys.Developers/wiki/Sign-in-request)
+  * [Sign in using client credentials flow](https://github.com/stratsys/Stratsys.Developers/wiki/Sign-in-using-client-credentials-flow)
+  * [Sign in using implicit flow](https://github.com/stratsys/Stratsys.Developers/wiki/Sign-in-using-implicit-flow)
+* [Metadata document](https://github.com/stratsys/Stratsys.Developers/wiki/Metadata-document)
