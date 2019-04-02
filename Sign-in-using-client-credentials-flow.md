@@ -37,7 +37,7 @@ grant_type=client_credentials
 &client_secret=K%2FMhc%2BlRGDdFWgKvl3SMnA%3D%3D
 ```
 
-:information_source: The request parameter values needs to be form encoded.
+:information_source: Don't forget to form encode the request parameter values.
 
 ### Second case: Access token request with a certificate
 A service-to-service access token request with a certificate contains the following parameters:
